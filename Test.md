@@ -36,7 +36,7 @@ AEGPs can add items to any After Effects menu, and are indistinguishable from Af
 ***
 ### *没图你说个JB[no pictue no talk]：*
 <!--![Effects plug-ins](assets/001/003-4bde5951.png)-->
-<spin id="id_effect" style="font-weight:bold" text-align=center>特效插件[Effect Plug-ins]</spin>
+<spin id="id_effect" style="font-weight:bold" text-align=center>特效插件[Effect Plug-ins]<a name="id_effect"></a></spin>
 <div  align="center">
 <img src="assets/001/003-4bde5951.png" width = "800" alt="Effects plug-ins" />
 </div>
