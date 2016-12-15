@@ -41,7 +41,7 @@ AEGPs can add items to any After Effects menu, and are indistinguishable from Af
 <img src="assets/001/003-4bde5951.png" width = "800" alt="Effects plug-ins" />
 </div>
 
-<spin id="id_aeio" style="font-weight:bold" align=center>AEIO插件[AEIO Plug-ins]</spin>
+<p id="id_aeio" style="font-weight:bold" align=center>AEIO插件[AEIO Plug-ins]</p>
 <div  align="center">
 <img src="assets/001/003-70bd825e.png" width = "800" alt="AEIOs and Photoshop Format plug-ins" />
 <img src="assets/001/003-88d51a53.png" width = "800" alt="AEIOs and Photoshop Format plug-ins" />
